@@ -23,11 +23,17 @@ export const skillGroups: SkillGroup[] = [
       'Storybook',
       'Jira',
       'Scrum',
+      'Vercel'
     ],
   },
   {
     category: 'State Management',
     description: 'Application state and architecture',
     skills: ['Redux', 'Redux-saga'],
+  },
+    {
+    category: 'Backend & Database',
+    description: 'Server-side development and data management',
+    skills: ['Supabase'],
   },
 ]
